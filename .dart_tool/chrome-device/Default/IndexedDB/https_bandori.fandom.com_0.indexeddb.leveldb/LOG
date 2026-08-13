@@ -1,0 +1,22 @@
+2026/08/13-23:38:43.176 63ac Reusing MANIFEST C:\Users\katan\AppData\Local\Temp\flutter_tools.e99ef82e\flutter_tools_chrome_device.ef8df6ac\Default\IndexedDB\https_bandori.fandom.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/08/13-23:38:43.176 63ac Recovering log #3
+2026/08/13-23:38:43.177 63ac Reusing old log C:\Users\katan\AppData\Local\Temp\flutter_tools.e99ef82e\flutter_tools_chrome_device.ef8df6ac\Default\IndexedDB\https_bandori.fandom.com_0.indexeddb.leveldb/000003.log 
+2026/08/13-23:52:42.409 63ac Level-0 table #5: started
+2026/08/13-23:52:42.424 63ac Level-0 table #5: 1181125 bytes OK
+2026/08/13-23:52:42.425 63ac Delete type=0 #3
+2026/08/13-23:56:07.661 30b4 Level-0 table #7: started
+2026/08/13-23:56:07.676 30b4 Level-0 table #7: 1131979 bytes OK
+2026/08/13-23:56:07.678 30b4 Delete type=0 #4
+2026/08/13-23:56:08.138 30b4 Compacting 1@1 + 1@2 files
+2026/08/13-23:56:08.156 30b4 Generated table #8@1: 170 keys, 20863 bytes
+2026/08/13-23:56:08.156 30b4 Compacted 1@1 + 1@2 files => 20863 bytes
+2026/08/13-23:56:08.156 30b4 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/08/13-23:56:40.463 63ac Level-0 table #10: started
+2026/08/13-23:56:40.480 63ac Level-0 table #10: 1136740 bytes OK
+2026/08/13-23:56:40.481 63ac Delete type=2 #5
+2026/08/13-23:56:40.482 63ac Delete type=0 #6
+2026/08/13-23:56:40.482 63ac Delete type=2 #7
+2026/08/13-23:56:42.737 63ac Compacting 1@1 + 1@2 files
+2026/08/13-23:56:42.746 63ac Generated table #11@1: 186 keys, 24492 bytes
+2026/08/13-23:56:42.746 63ac Compacted 1@1 + 1@2 files => 24492 bytes
+2026/08/13-23:56:42.747 63ac compacted to: files[ 0 0 1 0 0 0 0 ]

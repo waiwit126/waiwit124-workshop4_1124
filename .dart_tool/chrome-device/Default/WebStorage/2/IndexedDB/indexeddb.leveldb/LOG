@@ -1,0 +1,8 @@
+2026/08/13-23:39:38.967 30b4 Reusing MANIFEST C:\Users\katan\AppData\Local\Temp\flutter_tools.e99ef82e\flutter_tools_chrome_device.ef8df6ac\Default\WebStorage\2\IndexedDB\indexeddb.leveldb/MANIFEST-000001
+2026/08/13-23:39:38.967 30b4 Recovering log #7
+2026/08/13-23:39:38.968 30b4 Reusing old log C:\Users\katan\AppData\Local\Temp\flutter_tools.e99ef82e\flutter_tools_chrome_device.ef8df6ac\Default\WebStorage\2\IndexedDB\indexeddb.leveldb/000007.log 
+2026/08/13-23:39:38.968 30b4 Delete type=0 #3
+2026/08/13-23:39:38.968 30b4 Delete type=0 #4
+2026/08/13-23:39:38.968 30b4 Delete type=2 #5
+2026/08/13-23:39:39.019 3194 Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/08/13-23:39:39.020 3194 Manual compaction at level-1 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)

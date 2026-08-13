@@ -1,0 +1,15 @@
+2026/08/13-22:04:54.745 6a64 Reusing MANIFEST C:\Users\katan\AppData\Local\Temp\flutter_tools.d7e05630\flutter_tools_chrome_device.3bd97538\Default\WebStorage\2\IndexedDB\indexeddb.leveldb/MANIFEST-000001
+2026/08/13-22:04:54.745 6a64 Recovering log #4
+2026/08/13-22:04:54.746 6a64 Reusing old log C:\Users\katan\AppData\Local\Temp\flutter_tools.d7e05630\flutter_tools_chrome_device.3bd97538\Default\WebStorage\2\IndexedDB\indexeddb.leveldb/000004.log 
+2026/08/13-22:04:54.746 6a64 Delete type=0 #3
+2026/08/13-22:04:57.656 26f8 Level-0 table #8: started
+2026/08/13-22:04:57.658 26f8 Level-0 table #8: 21824 bytes OK
+2026/08/13-22:04:57.659 26f8 Delete type=0 #4
+2026/08/13-22:04:57.659 6910 Manual compaction at level-0 from '\x00\x03\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/08/13-22:04:57.660 6910 Manual compaction at level-1 from '\x00\x03\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at '\x00\x05\x01\x1f\x04\x03\x01\x03\x00N\x00E\x00W\x03\x00\x00\x00\x00\x00\x00L@\x03\x00@\xa6z\xba\xffyB\x00\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 583 : 1
+2026/08/13-22:04:57.660 6910 Compacting 1@1 + 1@2 files
+2026/08/13-22:04:57.661 6910 Generated table #9@1: 59 keys, 1356 bytes
+2026/08/13-22:04:57.661 6910 Compacted 1@1 + 1@2 files => 1356 bytes
+2026/08/13-22:04:57.661 6910 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/08/13-22:04:57.662 6910 Delete type=2 #8
+2026/08/13-22:04:57.662 6910 Manual compaction at level-1 from '\x00\x05\x01\x1f\x04\x03\x01\x03\x00N\x00E\x00W\x03\x00\x00\x00\x00\x00\x00L@\x03\x00@\xa6z\xba\xffyB\x00\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 583 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at (end)

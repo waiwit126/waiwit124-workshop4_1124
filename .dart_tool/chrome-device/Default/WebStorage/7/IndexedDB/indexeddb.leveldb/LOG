@@ -1,0 +1,7 @@
+2026/08/13-23:56:04.489 3194 Reusing MANIFEST C:\Users\katan\AppData\Local\Temp\flutter_tools.e99ef82e\flutter_tools_chrome_device.ef8df6ac\Default\WebStorage\7\IndexedDB\indexeddb.leveldb/MANIFEST-000001
+2026/08/13-23:56:04.489 3194 Recovering log #7
+2026/08/13-23:56:04.489 3194 Reusing old log C:\Users\katan\AppData\Local\Temp\flutter_tools.e99ef82e\flutter_tools_chrome_device.ef8df6ac\Default\WebStorage\7\IndexedDB\indexeddb.leveldb/000007.log 
+2026/08/13-23:56:13.719 63ac Compacting 1@1 + 1@2 files
+2026/08/13-23:56:13.726 63ac Generated table #10@1: 302 keys, 57293 bytes
+2026/08/13-23:56:13.726 63ac Compacted 1@1 + 1@2 files => 57293 bytes
+2026/08/13-23:56:13.727 63ac compacted to: files[ 0 0 1 0 0 0 0 ]
